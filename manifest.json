@@ -1,0 +1,104 @@
+{
+  "name": "MindCare - Mental Health Companion",
+  "short_name": "MindCare",
+  "description": "Your compassionate mental health companion providing support, mood tracking, and wellness exercises.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#6B73FF",
+  "theme_color": "#6B73FF",
+  "orientation": "portrait-primary",
+  "scope": "/",
+  "lang": "en-US",
+  "categories": ["health", "wellness", "medical", "lifestyle"],
+  "screenshots": [
+    {
+      "src": "https://via.placeholder.com/540x720/6B73FF/FFFFFF?text=MindCare+Mobile",
+      "sizes": "540x720",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "MindCare Mobile Interface"
+    },
+    {
+      "src": "https://via.placeholder.com/1280x720/6B73FF/FFFFFF?text=MindCare+Desktop",
+      "sizes": "1280x720",
+      "type": "image/png",
+      "form_factor": "wide",
+      "label": "MindCare Desktop Interface"
+    }
+  ],
+  "icons": [
+    {
+      "src": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTkyIiBoZWlnaHQ9IjE5MiIgdmlld0JveD0iMCAwIDE5MiAxOTIiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CjxjaXJjbGUgY3g9Ijk2IiBjeT0iOTYiIHI9Ijk2IiBmaWxsPSIjNkI3M0ZGIi8+CjxwYXRoIGQ9Ik05NiA0OEMxMjYuMzI4IDQ4IDE1MCA3MS42NzIgMTUwIDEwMkMxNTAgMTMyLjMyOCAxMjYuMzI4IDE1NiA5NiAxNTZDNjUuNjcyIDE1NiA0MiAxMzIuMzI4IDQyIDEwMkM0MiA3MS42NzIgNjUuNjcyIDQ4IDk2IDQ4WiIgZmlsbD0iI0ZGRkZGRiIgZmlsbC1vcGFjaXR5PSIwLjEiLz4KPHA7dGggZD0iTTk2IDY2QzExNi40IDY2IDEzMiA4MS42IDEzMiAxMDJDMTMyIDEyMi40IDExNi40IDEzOCA5NiAxMzhDNzUuNiAxMzggNjAgMTIyLjQgNjAgMTAyQzYwIDgxLjYgNzUuNiA2NiA5NiA2NloiIGZpbGw9IiNGRkZGRkYiLz4KPHA7dGggZD0iTTg0IDkwQzg3LjMxIDkwIDkwIDkyLjY5IDkwIDk2QzkwIDk5LjMxIDg3LjMxIDEwMiA4NCAxMDJDODAuNjkgMTAyIDc4IDk5LjMxIDc4IDk2Qzc4IDkyLjY5IDgwLjY5IDkwIDg0IDkwWiIgZmlsbD0iIzZCNzNGRiIvPgo8cGF0aCBkPSJNMTA4IDkwQzExMS4zMSA5MCAzMTQgOTIuNjkgMTE0IDk2QzExNCA5OS4zMSAxMTEuMzEgMTAyIDEwOCAxMDJDMTA0LjY5IDEwMiAxMDIgOTkuMzEgMTAyIDk2QzEwMiA5Mi42OSAxMDQuNjkgOTAgMTA4IDkwWiIgZmlsbD0iIzZCNzNGRiIvPgo8cGF0aCBkPSJNOTYgMTA4QzEwNC44IDEwOCAxMTIgMTE1LjIgMTEyIDEyNEMxMTIgMTI0IDEwNC44IDEyNCA5NiAxMjRDODcuMiAxMjQgODAgMTI0IDgwIDEyNEM4MCAxMTUuMiA4Ny4yIDEwOCA5NiAxMDhaIiBmaWxsPSIjNkI3M0ZGIi8+Cjwvc3ZnPgo=",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNTEyIiBoZWlnaHQ9IjUxMiIgdmlld0JveD0iMCAwIDUxMiA1MTIiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CjxjaXJjbGUgY3g9IjI1NiIgY3k9IjI1NiIgcj0iMjU2IiBmaWxsPSIjNkI3M0ZGIi8+CjxwYXRoIGQ9Ik0yNTYgMTI4QzMzNy44MiAxMjggNDAyLjY2NyAxOTIuODM0IDQwMi4jNjcgMjc0LjY2N0M0MDIuNjY3IDM1Ni41IDMzNy44MiA0MjEuMzMzIDI1NiA0MjEuMzMzQzE3NC4xOCA0MjEuMzMzIDEwOS4zMzMgMzU2LjUgMTA5LjMzMyAyNzQuNjY3QzEwOS4zMzMgMTkyLjgzNCAxNzQuMTggMTI4IDI1NiAxMjhaIiBmaWxsPSIjRkZGRkZGIiBmaWxsLW9wYWNpdHk9IjAuMSIvPgo8cGF0aCBkPSJNMjU2IDE3NkMzMTAuNzMgMTc2IDM1NC42NjcgMjE5LjkzNCAzNTQuNjY3IDI3NC42NjdDMzU0LjY2NyAzMjkuNCAzMTAuNzMgMzczLjMzMyAyNTYgMzczLjMzM0MyMDEuMjcgMzczLjMzMyAxNTcuMzMzIDMyOS40IDE1Ny4zMzMgMjc0LjY2N0MxNTcuMzMzIDIxOS45MzQgMjAxLjI3IDE3NiAyNTYgMTc2WiIgZmlsbD0iI0ZGRkZGRiIvPgo8cGF0aCBkPSJNMjI0IDI0MEMyMzEuNzMgMjQwIDI0MCAyNDguMjcgMjQwIDI1NkMyNDAgMjYzLjczIDIzMS43MyAyNzIgMjI0IDI3MkMyMTYuMjcgMjcyIDIwOCAyNjMuNzMgMjA4IDI1NkMyMDggMjQ4LjI3IDIxNi4yNyAyNDAgMjI0IDI0MFoiIGZpbGw9IiM2QjczRkYiLz4KPHA7dGggZD0iTTI4OCAyNDBDMjk1LjczIDI0MCAzMDQgMjQ4LjI3IDMwNCAyNTZDMzA0IDI2My43MyAyOTUuNzMgMjcyIDI4OCAyNzJDMjgwLjI3IDI3MiAyNzIgMjYzLjczIDI3MiAyNTZDMjcyIDI0OC4yNyAyODAuMjcgMjQwIDI4OCAyNDBaIiBmaWxsPSIjNkI3M0ZGIi8+CjxwYXRoIGQ9Ik0yNTYgMjg4QzI3OS43IDI4OCAyOTguNjY3IDMwNi45MyAyOTguNjY3IDMzMC42NjdDMjk4LjY2NyAzMzAuNjY3IDI3OS43IDMzMC42NjcgMjU2IDMzMC42NjdDMjMyLjMgMzMwLjY2NyAyMTMuMzMzIDMzMC42NjcgMjEzLjMzMyAzMzAuNjY3QzIxMy4zMzMgMzA2LjkzIDIzMi4zIDI4OCAyNTYgMjg4WiIgZmlsbD0iIzZCNzNGRiIvPgo8L3N2Zz4K",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTQ0IiBoZWlnaHQ9IjE0NCIgdmlld0JveD0iMCAwIDE0NCAxNDQiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CjxjaXJjbGUgY3g9IjcyIiBjeT0iNzIiIHI9IjcyIiBmaWxsPSIjNkI3M0ZGIi8+CjxwYXRoIGQ9Ik03MiAzNkM5NC45MDEgMzYgMTEyLjUgNTMuNTk5IDExMi41IDc2LjVDMTEyLjUgOTkuNDAxIDk0LjkwMSAxMTcgNzIgMTE3QzQ5LjA5OSAxMTcgMzEuNSA5OS40MDEgMzEuNSA3Ni41QzMxLjUgNTMuNTk5IDQ5LjA5OSAzNiA3MiAzNloiIGZpbGw9IiNGRkZGRkYiIGZpbGwtb3BhY2l0eT0iMC4xIi8+CjxwYXRoIGQ9Ik03MiA0OS41Qzg3LjMgNDkuNSA5OSA2MS4yIDk5IDc2LjVDOTkgOTEuOCA4Ny4zIDEwMy41IDcyIDEwMy41QzU2LjcgMTAzLjUgNDUgOTEuOCA0NSA3Ni41QzQ1IDYxLjIgNTYuNyA0OS41IDcyIDQ5LjVaIiBmaWxsPSIjRkZGRkZGIi8+CjxwYXRoIGQ9Ik02MyA2Ny41QzY1LjQ4NSA2Ny41IDY3LjUgNjkuNTE1IDY3LjUgNzJDNjcuNSA3NC40ODUgNjUuNDg1IDc2LjUgNjMgNzYuNUM2MC41MTUgNzYuNSA1OC41IDc0LjQ4NSA1OC41IDcyQzU4LjUgNjkuNTE1IDYwLjUxNSA2Ny41IDYzIDY3LjVaIiBmaWxsPSIjNkI3M0ZGIi8+CjxwYXRoIGQ9Ik04MSA2Ny41QzgzLjQ4NSA2Ny41IDg1LjUgNjkuNTE1IDg1LjUgNzJDODUuNSA3NC40ODUgODMuNDg1IDc2LjUgODEgNzYuNUM3OC41MTUgNzYuNSA3Ni41IDc0LjQ4NSA3Ni41IDcyQzc2LjUgNjkuNTE1IDc4LjUxNSA2Ny41IDgxIDY3LjVaIiBmaWxsPSIjNkI3M0ZGIi8+CjxwYXRoIGQ9Ik03MiA4MUM3OC42IDgxIDg0IDg2LjQgODQgOTNDODQgOTMgNzguNiA5MyA3MiA5M0M2NS40IDkzIDYwIDkzIDYwIDkzQzYwIDg2LjQgNjUuNCA4MSA3MiA4MVoiIGZpbGw9IiM2QjczRkYiLz4KPC9zdmc+Cg==",
+      "sizes": "144x144",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Start Chat",
+      "short_name": "Chat",
+      "description": "Begin a conversation with your mental health companion",
+      "url": "/#chat",
+      "icons": [
+        {
+          "src": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iOTYiIGhlaWdodD0iOTYiIHZpZXdCb3g9IjAgMCA5NiA5NiIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPGNpcmNsZSBjeD0iNDgiIGN5PSI0OCIgcj0iNDgiIGZpbGw9IiM2QjczRkYiLz4KPHA7dGggZD0iTTI0IDM2SDE2QzE0LjkgMzYgMTQgMzYuOSAxNCAzOFY3MEMxNCA3MS4xIDE0LjkgNzIgMTYgNzJIMjBWNzhMMjggNzJINzJDNzMuMSA3MiA3NCA3MS4xIDc0IDcwVjM4Qzc0IDM2LjkgNzMuMSAzNiA3MiAzNkg4MEMOMC45IDM2IDgyIDM2LjkgODIgMzhWODBDODIgODEuMSA4MS4xIDgyIDgwIDgySDMwTDIyIDg4VjgySDIwQzE4LjkgODIgMTggODEuMSAxOCA4MFY3NEgxNkMxNC45IDc0IDE0IDczLjEgMTQgNzJaIiBmaWxsPSIjRkZGRkZGIi8+Cjwvc3ZnPgo=",
+          "sizes": "96x96"
+        }
+      ]
+    },
+    {
+      "name": "Track Mood",
+      "short_name": "Mood",
+      "description": "Log and track your daily mood",
+      "url": "/#mood",
+      "icons": [
+        {
+          "src": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iOTYiIGhlaWdodD0iOTYiIHZpZXdCb3g9IjAgMCA5NiA5NiIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPGNpcmNsZSBjeD0iNDgiIGN5PSI0OCIgcj0iNDgiIGZpbGw9IiM0MkM1QjUiLz4KPHA7dGggZD0iTTQ4IDE2QzY1LjY3MiAxNiA4MCAzMC4zMjggODAgNDhDODAgNjUuNjcyIDY1LjY3MiA4MCA0OCA4MEMzMC4zMjggODAgMTYgNjUuNjcyIDE2IDQ4QzE2IDMwLjMyOCAzMC4zMjggMTYgNDggMTZaIiBmaWxsPSIjRkZGRkZGIi8+CjxwYXRoIGQ9Ik0zNiA0MkMzNy42NTcgNDIgMzkgNDAuNjU3IDM5IDM5QzM5IDM3LjM0MyAzNy42NTcgMzYgMzYgMzZDMzQuMzQzIDM2IDMzIDM3LjM0MyAzMyAzOUMzMyA0MC42NTcgMzQuMzQzIDQyIDM2IDQyWiIgZmlsbD0iIzQyQzVCNSIvPgo8cGF0aCBkPSJNNjAgNDJDNjEuNjU3IDQyIDYzIDQwLjY1NyA2MyAzOUM2MyAzNy4zNDMgNjEuNjU3IDM2IDYwIDM2QzU4LjM0MyAzNiA1NyAzNy4zNDMgNTcgMzlDNTcgNDAuNjU3IDU4LjM0MyA0MiA2MCA0MloiIGZpbGw9IiM0MkM1QjUiLz4KPHA7dGggZD0iTTQ4IDU0QzU0LjYgNTQgNjAgNTguMzYgNjAgNjBDNjAgNjAgNTQuNiA2MCA0OCA2MEMzNS40IDYwIDMwIDYwIDMwIDYwQzMwIDU4LjM2IDM1LjQgNTQgNDggNTRaIiBmaWxsPSIjNDJDNUI1Ii8+Cjwvc3ZnPgo=",
+          "sizes": "96x96"
+        }
+      ]
+    },
+    {
+      "name": "Wellness Exercises",
+      "short_name": "Exercises",
+      "description": "Practice breathing, meditation, and grounding exercises",
+      "url": "/#exercises",
+      "icons": [
+        {
+          "src": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iOTYiIGhlaWdodD0iOTYiIHZpZXdCb3g9IjAgMCA5NiA5NiIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPGNpcmNsZSBjeD0iNDgiIGN5PSI0OCIgcj0iNDgiIGZpbGw9IiM1MUNGNjYiLz4KPHA7dGggZD0iTTQ4IDIwQzUwLjIgMjAgNTIgMjEuOCA1MiAyNFY0MEg2OEM3MC4yIDQwIDcyIDQxLjggNzIgNDRDNzIgNDYuMiA3MC4yIDQ4IDY4IDQ4SDUyVjY0SDY4Qzc0LjIgNjQgNzIgNDEuOCA3MiA0NEM3MiA0Ni4yIDcwLjIgNDggNjggNDhWNjRDNzAuMiA2NCA3MiA2NS44IDcyIDY4Qzc2IDcwLjIgNzAuMiA3MiA2OCA3Mkg1MlY3MkM1NCA3NC4yIDUyIDc2IDUwIDc2SDQ2QzQ0IDc2IDQ0IDc0LjIgNDQgNzJWNTZIMjhDMjUuOCA1NiAyNCA1NC4yIDI0IDUyQzI0IDQ5LjggMjUuOCA0OCAyOCA0OEg0NFY0MkgzNEMyNy44IDMyIDI1LjggNDIgMjUuOCA0NEMyNSA0MS44IDI3LjggMjggMjhINDBWMjhDMzAuMiA0NCAyOCAyNCCA0MCAyNEM0MCAyMS44IDQxLjggMjAgNDQgMjBINDhaIiBmaWxsPSIjRkZGRkZGIi8+Cjwvc3ZnPgo=",
+          "sizes": "96x96"
+        }
+      ]
+    },
+    {
+      "name": "Crisis Support",
+      "short_name": "Crisis",
+      "description": "Access immediate crisis support resources",
+      "url": "/#crisis",
+      "icons": [
+        {
+          "src": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iOTYiIGhlaWdodD0iOTYiIHZpZXdCb3g9IjAgMCA5NiA5NiIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPGNpcmNsZSBjeD0iNDgiIGN5PSI0OCIgcj0iNDgiIGZpbGw9IiNGRjZCNkIiLz4KPHA7dGggZD0iTTQ4IDE2QzU3LjMzNCAxNiA2NS4zMzQgMjQuMzMzIDY0LjY2NyAzMy42NjdMNjIuNjY3IDU5LjMzM0M2Mi4zMzMgNjEuMzMzIDYwLjY2NyA2MyA1OC42NjcgNjNIMzdDNzUgNjMgMTMuMzMzIDYxIDEzIDU5TDEzMCA0M0wxMSAzMy42NjdDMTIuNjY3IDI0LjMzMyAxOS42NjcgMTYgNDggMTZaIiBmaWxsPSIjRkZGRkZGIi8+CjxwYXRoIGQ9Ik00OCA3MkM1MC4yIDcyIDUyIDczLjggNTIgNzZDNTIgNzguMiA1MC4yIDgwIDQ4IDgwQzQ1LjggODAgNDQgNzguMiA0NCA3NkM0NCA3My44IDQ1LjggNzIgNDggNzJaIiBmaWxsPSIjRkZGRkZGIi8+Cjwvc3ZnPgo=",
+          "sizes": "96x96"
+        }
+      ]
+    }
+  ],
+  "related_applications": [],
+  "prefer_related_applications": false,
+  "edge_side_panel": {
+    "preferred_width": 400
+  }
+}

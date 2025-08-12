@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MindCare - Your Mental Health Companion</title>
+    <meta name="description" content="Your compassionate mental health companion providing support, mood tracking, and wellness exercises.">
+    <meta name="keywords" content="mental health, wellness, anxiety, depression, mood tracker, meditation, breathing exercises">
+    <meta name="author" content="MindCare Team">
+    <meta name="theme-color" content="#6B73FF">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <meta name="apple-mobile-web-app-title" content="MindCare">
+    
+    <!-- PWA Manifest -->
+    <link rel="manifest" href="manifest.json">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMzIiIGhlaWdodD0iMzIiIHZpZXdCb3g9IjAgMCAzMiAzMiIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPGNpcmNsZSBjeD0iMTYiIGN5PSIxNiIgcj0iMTYiIGZpbGw9IiM2QjczRkYiLz4KPHA7dGggZD0iTTE2IDhDMjEuMTI4IDggMjUgMTEuODcyIDI1IDEzQzI1IDE5LjEyOCAyMS4xMjggMjMgMTYgMjNDMTAuODcyIDIzIDcgMTkuMTI4IDcgMTdDNyAxMS44NzIgMTAuODcyIDggMTYgOFoiIGZpbGw9IiNGRkZGRkYiLz4KPHA7dGggZD0iTTE0IDE1QzE0LjU1MiAxNSAxNSAxNC41NTIgMTUgMTRDMTUgMTMuNDQ4IDE0LjU1MiAxMyAxNCAxM0MxMy40NDggMTMgMTMgMTMuNDQ4IDEzIDE0QzEzIDE0LjU1MiAxMy40NDggMTUgMTQgMTVaIiBmaWxsPSIjNkI3M0ZGIi8+CjxwYXRoIGQ9Ik0xOCAxNUMxOC41NTIgMTUgMTkgMTQuNTUyIDE5IDE0QzE5IDEzLjQ0OCAxOC41NTIgMTMgMTggMTNDMTcuNDQ4IDEzIDE3IDEzLjQ0OCAxNyAxNEMxNyAxNC41NTIgMTcuNDQ4IDE1IDE4IDE1WiIgZmlsbD0iIzZCNzNGRiIvPgo8cGF0aCBkPSJNMTYgMThDMTcuOCAxOCAxOS4yIDE5LjIgMTkuMiAxOUMxOS4yIDE5IDE3LjggMTkgMTYgMTlDMTQuMiAxOSAxMi44IDE5IDEyLjggMTlDMTIuOCAxOS4yIDY5LjIgMTggMTYgMThaIiBmaWxsPSIjNkI3M0ZGIi8+Cjwvc3ZnPgo=">
+    
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div id="loading-screen" class="loading-screen">
+        <div class="loading-content">
+            <div class="loading-icon">
+                <i class="fas fa-heart"></i>
+            </div>
+            <h2>MindCare</h2>
+            <p>Your Mental Health Companion</p>
+            <div class="loading-spinner"></div>
+        </div>
+    </div>
+
+    <!-- Main App Container -->
+    <div id="app-container" class="app-container hidden">
+        <!-- Header -->
+        <header class="app-header">
+            <div class="header-content">
+                <div class="logo">
+                    <i class="fas fa-heart"></i>
+                    <span>MindCare</span>
+                </div>
+                <div class="header-actions">
+                    <button id="emergency-btn" class="emergency-btn">
+                        <i class="fas fa-phone"></i>
+                        Emergency
+                    </button>
+                    <button id="menu-btn" class="menu-btn">
+                        <i class="fas fa-bars"></i>
+                    </button>
+                </div>
+            </div>
+        </header>
+
+        <!-- Side Menu -->
+        <div id="side-menu" class="side-menu">
+            <div class="menu-header">
+                <h3>Menu</h3>
+                <button id="close-menu" class="close-btn">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <nav class="menu-nav">
+                <a href="#" data-section="chat" class="menu-item active">
+                    <i class="fas fa-comments"></i>
+                    Chat with MindCare
+                </a>
+                <a href="#" data-section="mood" class="menu-item">
+                    <i class="fas fa-smile"></i>
+                    Mood Tracker
+                </a>
+                <a href="#" data-section="exercises" class="menu-item">
+                    <i class="fas fa-leaf"></i>
+                    Wellness Exercises
+                </a>
+                <a href="#" data-section="resources" class="menu-item">
+                    <i class="fas fa-book-open"></i>
+                    Resources
+                </a>
+                <a href="#" data-section="progress" class="menu-item">
+                    <i class="fas fa-chart-line"></i>
+                    Progress
+                </a>
+            </nav>
+            <div class="menu-footer">
+                <button id="crisis-help" class="crisis-btn">
+                    <i class="fas fa-exclamation-triangle"></i>
+                    Crisis Support
+                </button>
+            </div>
+        </div>
+
+        <!-- Main Content Area -->
+        <main class="main-content">
+            <!-- Welcome/Onboarding Section -->
+            <section id="welcome-section" class="welcome-section">
+                <div class="welcome-content">
+                    <div class="welcome-icon">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <h1>Welcome to MindCare</h1>
+                    <p>I'm here to support you through your mental health journey. Whether you're feeling stressed, anxious, or just need someone to talk to, I'm here 24/7.</p>
+                    
+                    <div class="quick-mood-check">
+                        <h3>How are you feeling right now?</h3>
+                        <div class="mood-options">
+                            <button class="mood-btn" data-mood="great">
+                                <i class="fas fa-laugh-beam"></i>
+                                Great
+                            </button>
+                            <button class="mood-btn" data-mood="good">
+                                <i class="fas fa-smile"></i>
+                                Good
+                            </button>
+                            <button class="mood-btn" data-mood="okay">
+                                <i class="fas fa-meh"></i>
+                                Okay
+                            </button>
+                            <button class="mood-btn" data-mood="low">
+                                <i class="fas fa-frown"></i>
+                                Low
+                            </button>
+                            <button class="mood-btn" data-mood="struggling">
+                                <i class="fas fa-sad-tear"></i>
+                                Struggling
+                            </button>
+                        </div>
+                    </div>
+
+                    <button id="start-chat" class="primary-btn">
+                        <i class="fas fa-comments"></i>
+                        Start Conversation
+                    </button>
+                </div>
+            </section>
+
+            <!-- Chat Section -->
+            <section id="chat-section" class="section hidden">
+                <div class="chat-container">
+                    <div class="chat-messages" id="chat-messages">
+                        <!-- Messages will be dynamically added here -->
+                    </div>
+                    
+                    <div class="chat-input-container">
+                        <div class="quick-responses" id="quick-responses">
+                            <!-- Quick response buttons -->
+                        </div>
+                        <div class="chat-input">
+                            <input type="text" id="message-input" placeholder="Type your message..." />
+                            <button id="send-btn" class="send-btn">
+                                <i class="fas fa-paper-plane"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Mood Tracker Section -->
+            <section id="mood-section" class="section hidden">
+                <div class="section-content">
+                    <div class="section-header">
+                        <h2>
+                            <i class="fas fa-smile"></i>
+                            Mood Tracker
+                        </h2>
+                        <p>Track your emotional wellbeing over time</p>
+                    </div>
+
+                    <div class="mood-tracker">
+                        <div class="current-mood">
+                            <h3>How are you feeling today?</h3>
+                            <div class="mood-scale">
+                                <div class="mood-slider-container">
+                                    <input type="range" id="mood-slider" min="1" max="10" value="5" class="mood-slider">
+                                    <div class="mood-labels">
+                                        <span>Very Low</span>
+                                        <span>Neutral</span>
+                                        <span>Very Good</span>
+                                    </div>
+                                </div>
+                                <div class="mood-display">
+                                    <div id="mood-emoji" class="mood-emoji">😐</div>
+                                    <span id="mood-text" class="mood-text">Neutral</span>
+                                </div>
+                            </div>
+                            
+                            <div class="mood-details">
+                                <label for="mood-note">What's on your mind? (Optional)</label>
+                                <textarea id="mood-note" placeholder="Describe what you're feeling or what happened today..."></textarea>
+                            </div>
+                            
+                            <button id="save-mood" class="primary-btn">
+                                <i class="fas fa-save"></i>
+                                Save Today's Mood
+                            </button>
+                        </div>
+
+                        <div class="mood-history">
+                            <h3>Your Mood History</h3>
+                            <div class="mood-chart" id="mood-chart">
+                                <!-- Chart will be rendered here -->
+                            </div>
+                            <div class="mood-log" id="mood-log">
+                                <!-- Mood entries will be listed here -->
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Wellness Exercises Section -->
+            <section id="exercises-section" class="section hidden">
+                <div class="section-content">
+                    <div class="section-header">
+                        <h2>
+                            <i class="fas fa-leaf"></i>
+                            Wellness Exercises
+                        </h2>
+                        <p>Guided activities to help you feel better</p>
+                    </div>
+
+                    <div class="exercises-grid">
+                        <div class="exercise-card" data-exercise="breathing">
+                            <div class="exercise-icon">
+                                <i class="fas fa-wind"></i>
+                            </div>
+                            <h3>Breathing Exercise</h3>
+                            <p>4-7-8 breathing technique for relaxation</p>
+                            <button class="exercise-btn">Start Exercise</button>
+                        </div>
+
+                        <div class="exercise-card" data-exercise="grounding">
+                            <div class="exercise-icon">
+                                <i class="fas fa-hand-paper"></i>
+                            </div>
+                            <h3>5-4-3-2-1 Grounding</h3>
+                            <p>Ground yourself using your five senses</p>
+                            <button class="exercise-btn">Start Exercise</button>
+                        </div>
+
+                        <div class="exercise-card" data-exercise="meditation">
+                            <div class="exercise-icon">
+                                <i class="fas fa-om"></i>
+                            </div>
+                            <h3>Quick Meditation</h3>
+                            <p>5-minute guided mindfulness meditation</p>
+                            <button class="exercise-btn">Start Exercise</button>
+                        </div>
+
+                        <div class="exercise-card" data-exercise="gratitude">
+                            <div class="exercise-icon">
+                                <i class="fas fa-heart"></i>
+                            </div>
+                            <h3>Gratitude Practice</h3>
+                            <p>Focus on positive aspects of your life</p>
+                            <button class="exercise-btn">Start Exercise</button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Resources Section -->
+            <section id="resources-section" class="section hidden">
+                <div class="section-content">
+                    <div class="section-header">
+                        <h2>
+                            <i class="fas fa-book-open"></i>
+                            Mental Health Resources
+                        </h2>
+                        <p>Helpful information and support services</p>
+                    </div>
+
+                    <div class="resources-content">
+                        <div class="resource-category">
+                            <h3>
+                                <i class="fas fa-phone"></i>
+                                Crisis Support
+                            </h3>
+                            <div class="resource-list">
+                                <div class="resource-item urgent">
+                                    <strong>National Suicide Prevention Lifeline</strong>
+                                    <p>988 (US) - Available 24/7</p>
+                                </div>
+                                <div class="resource-item urgent">
+                                    <strong>Crisis Text Line</strong>
+                                    <p>Text HOME to 741741</p>
+                                </div>
+                                <div class="resource-item urgent">
+                                    <strong>Emergency Services</strong>
+                                    <p>911 (US) / 999 (UK) / 112 (EU)</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="resource-category">
+                            <h3>
+                                <i class="fas fa-user-md"></i>
+                                Professional Help
+                            </h3>
+                            <div class="resource-list">
+                                <div class="resource-item">
+                                    <strong>Psychology Today</strong>
+                                    <p>Find therapists and counselors in your area</p>
+                                    <a href="https://www.psychologytoday.com" target="_blank">Visit Website</a>
+                                </div>
+                                <div class="resource-item">
+                                    <strong>BetterHelp</strong>
+                                    <p>Online therapy platform</p>
+                                    <a href="https://www.betterhelp.com" target="_blank">Learn More</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="resource-category">
+                            <h3>
+                                <i class="fas fa-users"></i>
+                                Support Communities
+                            </h3>
+                            <div class="resource-list">
+                                <div class="resource-item">
+                                    <strong>Mental Health America</strong>
+                                    <p>Support groups and resources</p>
+                                    <a href="https://www.mhanational.org" target="_blank">Visit Website</a>
+                                </div>
+                                <div class="resource-item">
+                                    <strong>NAMI (National Alliance on Mental Illness)</strong>
+                                    <p>Education, support, and advocacy</p>
+                                    <a href="https://www.nami.org" target="_blank">Learn More</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Progress Section -->
+            <section id="progress-section" class="section hidden">
+                <div class="section-content">
+                    <div class="section-header">
+                        <h2>
+                            <i class="fas fa-chart-line"></i>
+                            Your Progress
+                        </h2>
+                        <p>Track your mental health journey</p>
+                    </div>
+
+                    <div class="progress-content">
+                        <div class="progress-stats">
+                            <div class="stat-card">
+                                <div class="stat-icon">
+                                    <i class="fas fa-calendar-day"></i>
+                                </div>
+                                <div class="stat-info">
+                                    <h3 id="days-tracked">0</h3>
+                                    <p>Days Tracked</p>
+                                </div>
+                            </div>
+                            
+                            <div class="stat-card">
+                                <div class="stat-icon">
+                                    <i class="fas fa-comments"></i>
+                                </div>
+                                <div class="stat-info">
+                                    <h3 id="conversations">0</h3>
+                                    <p>Conversations</p>
+                                </div>
+                            </div>
+                            
+                            <div class="stat-card">
+                                <div class="stat-icon">
+                                    <i class="fas fa-leaf"></i>
+                                </div>
+                                <div class="stat-info">
+                                    <h3 id="exercises-completed">0</h3>
+                                    <p>Exercises Completed</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="progress-insights">
+                            <h3>Insights & Patterns</h3>
+                            <div id="insights-content" class="insights-content">
+                                <p>Start tracking your mood and using exercises to see personalized insights here.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <!-- Exercise Modal -->
+    <div id="exercise-modal" class="modal hidden">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3 id="exercise-title">Exercise</h3>
+                <button id="close-exercise" class="close-btn">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="modal-body" id="exercise-content">
+                <!-- Exercise content will be loaded here -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Crisis Modal -->
+    <div id="crisis-modal" class="modal hidden">
+        <div class="modal-content crisis-modal">
+            <div class="modal-header">
+                <h3>
+                    <i class="fas fa-exclamation-triangle"></i>
+                    Crisis Support
+                </h3>
+            </div>
+            <div class="modal-body">
+                <p><strong>If you're having thoughts of suicide or self-harm, please reach out for help immediately:</strong></p>
+                
+                <div class="crisis-options">
+                    <a href="tel:988" class="crisis-btn primary">
+                        <i class="fas fa-phone"></i>
+                        Call 988 (Suicide Prevention)
+                    </a>
+                    <a href="tel:911" class="crisis-btn emergency">
+                        <i class="fas fa-ambulance"></i>
+                        Call 911 (Emergency)
+                    </a>
+                    <a href="sms:741741&body=HOME" class="crisis-btn">
+                        <i class="fas fa-sms"></i>
+                        Text HOME to 741741
+                    </a>
+                </div>
+                
+                <p>You are not alone. Help is available, and your life has value.</p>
+                
+                <button id="close-crisis" class="secondary-btn">
+                    I'm Safe for Now
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
